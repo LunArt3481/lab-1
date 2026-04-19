@@ -9,141 +9,141 @@ static void task(string mass, int num)
     Console.WriteLine();
 }
 
-//task("Цветочная клумба имеет форму круга. По заданному радиусу вычислить ее\r\nпериметр и площадь", 1);
+task("Цветочная клумба имеет форму круга. По заданному радиусу вычислить ее\r\nпериметр и площадь", 1);
 
-//Console.Write("Введите радиус окружности: ");
+Console.Write("Введите радиус окружности: ");
 
-//double radius;
+double radius;
 
-//while (true)
-//{
-//    try
-//    {
-//        radius = Convert.ToInt16(Console.ReadLine());
-//        break;
-//    }
-//    catch (Exception e)
-//    {
-//        Console.ForegroundColor = ConsoleColor.Red;
-//        Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
-//        Console.ForegroundColor = ConsoleColor.White;
-//        Console.WriteLine("Нажмите чтобы продолжить . . .");
-//        Console.ReadKey();
-//    }
-//}
+while (true)
+{
+   try
+   {
+       radius = Convert.ToInt16(Console.ReadLine());
+       break;
+   }
+   catch (Exception e)
+   {
+       Console.ForegroundColor = ConsoleColor.Red;
+       Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
+       Console.ForegroundColor = ConsoleColor.White;
+       Console.WriteLine("Нажмите чтобы продолжить . . .");
+       Console.ReadKey();
+   }
+}
 
-//Console.WriteLine($"Периметр - {2 * Math.PI * radius:F2}");
-//Console.WriteLine($"Площадь - {Math.PI * radius * radius:F2}");
+Console.WriteLine($"Периметр - {2 * Math.PI * radius:F2}");
+Console.WriteLine($"Площадь - {Math.PI * radius * radius:F2}");
 
-//task("Вычислить периметр и площадь прямоугольного треугольника по заданному\r\nкатету и острому углу", 2);
+task("Вычислить периметр и площадь прямоугольного треугольника по заданному\r\nкатету и острому углу", 2);
 
-//Console.Write("Ввесиде катет треугольника: ");
+Console.Write("Ввесиде катет треугольника: ");
 
-//double cath;        // Катет 
+double cath;        // Катет 
 
-//while (true)
-//{
-//    try
-//    {
-//        cath = Convert.ToInt16(Console.ReadLine());
-//        break;
-//    }
-//    catch (Exception e)
-//    {
-//        Console.ForegroundColor = ConsoleColor.Red;
-//        Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
-//        Console.ForegroundColor = ConsoleColor.White;
-//        Console.WriteLine("Нажмите чтобы продолжить . . .");
-//        Console.ReadKey();
-//    }
-//}
+while (true)
+{
+   try
+   {
+       cath = Convert.ToInt16(Console.ReadLine());
+       break;
+   }
+   catch (Exception e)
+   {
+       Console.ForegroundColor = ConsoleColor.Red;
+       Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
+       Console.ForegroundColor = ConsoleColor.White;
+       Console.WriteLine("Нажмите чтобы продолжить . . .");
+       Console.ReadKey();
+   }
+}
 
-//Console.Write("Ввесиде острый угол треугольника: ");
+Console.Write("Ввесиде острый угол треугольника: ");
 
-//double corn;        // Угол
+double corn;        // Угол
 
-//while (true)
-//{
-//    try
-//    {
-//        corn = Convert.ToInt16(Console.ReadLine());
-//        break;
-//    }
-//    catch (Exception e)
-//    {
-//        Console.ForegroundColor = ConsoleColor.Red;
-//        Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
-//        Console.ForegroundColor = ConsoleColor.White;
-//        Console.WriteLine("Нажмите чтобы продолжить . . .");
-//        Console.ReadKey();
-//    }
-//}
+while (true)
+{
+   try
+   {
+       corn = Convert.ToInt16(Console.ReadLine());
+       break;
+   }
+   catch (Exception e)
+   {
+       Console.ForegroundColor = ConsoleColor.Red;
+       Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
+       Console.ForegroundColor = ConsoleColor.White;
+       Console.WriteLine("Нажмите чтобы продолжить . . .");
+       Console.ReadKey();
+   }
+}
 
-//Console.WriteLine("Был введен:\nпротиволежащий угол - 1\nприлежащий угол - 2");
+Console.WriteLine("Был введен:\nпротиволежащий угол - 1\nприлежащий угол - 2");
 
-//int number = 0;
+int number = 0;
 
-//while (true)
-//{
-//    try
-//    {
-//        number = Convert.ToInt16(Console.ReadLine());
-//    }
-//    catch (Exception e)
-//    {
-//        Console.ForegroundColor = ConsoleColor.Red;
-//        Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
-//        Console.ForegroundColor = ConsoleColor.White;
-//        Console.WriteLine("Нажмите чтобы продолжить . . .");
-//        Console.ReadKey();
-//    }
-//    if (number == 1 || number == 2) 
-//    {
-//        break;
-//    }
-//    else
-//    {
-//        Console.WriteLine("1 или 2");
-//    }
-//}
+while (true)
+{
+   try
+   {
+       number = Convert.ToInt16(Console.ReadLine());
+   }
+   catch (Exception e)
+   {
+       Console.ForegroundColor = ConsoleColor.Red;
+       Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
+       Console.ForegroundColor = ConsoleColor.White;
+       Console.WriteLine("Нажмите чтобы продолжить . . .");
+       Console.ReadKey();
+   }
+   if (number == 1 || number == 2) 
+   {
+       break;
+   }
+   else
+   {
+       Console.WriteLine("1 или 2");
+   }
+}
 
-//double rad = corn * Math.PI / 180;
+double rad = corn * Math.PI / 180;
 
-//switch (number)
-//{
-//    case 1: 
-//        Console.WriteLine($"Площадь - { (cath * cath) / (2 * Math.Tan(rad)) :F4}");
-//        break;
-//    case 2:
-//        Console.WriteLine($"Площадь - { (cath * cath * Math.Tan(rad)) / 2 :F4}");
-//        break;
-//}
+switch (number)
+{
+   case 1: 
+       Console.WriteLine($"Площадь - { (cath * cath) / (2 * Math.Tan(rad)) :F4}");
+       break;
+   case 2:
+       Console.WriteLine($"Площадь - { (cath * cath * Math.Tan(rad)) / 2 :F4}");
+       break;
+}
 
-//task("По заданному диаметру вычислить длину и площадь окружности.", 3);
+task("По заданному диаметру вычислить длину и площадь окружности.", 3);
 
-//Console.Write("Введите диаметр окружности: ");
+Console.Write("Введите диаметр окружности: ");
 
-//double diam;
+double diam;
 
-//while (true)
-//{
-//    try
-//    {
-//        diam = Convert.ToInt16(Console.ReadLine());
-//        break;
-//    }
-//    catch (Exception e)
-//    {
-//        Console.ForegroundColor = ConsoleColor.Red;
-//        Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
-//        Console.ForegroundColor = ConsoleColor.White;
-//        Console.WriteLine("Нажмите чтобы продолжить . . .");
-//        Console.ReadKey();
-//    }
-//}
+while (true)
+{
+   try
+   {
+       diam = Convert.ToInt16(Console.ReadLine());
+       break;
+   }
+   catch (Exception e)
+   {
+       Console.ForegroundColor = ConsoleColor.Red;
+       Console.WriteLine($"Ошибка: {e.Message}\nПопробуйте снова\n");
+       Console.ForegroundColor = ConsoleColor.White;
+       Console.WriteLine("Нажмите чтобы продолжить . . .");
+       Console.ReadKey();
+   }
+}
 
-//Console.WriteLine($"Длинна - {Math.PI * diam:F2}");
-//Console.WriteLine($"Площадь - {(Math.PI * diam * diam) / 4:F2}");
+Console.WriteLine($"Длинна - {Math.PI * diam:F2}");
+Console.WriteLine($"Площадь - {(Math.PI * diam * diam) / 4:F2}");
 
 task("Участок леса имеет форму равнобочной трапеции. Вычислить по заданным\r\nсторонам ее периметр и площадь", 4);
 
